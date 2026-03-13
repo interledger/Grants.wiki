@@ -1,4 +1,4 @@
-# Digital Financial Services
+# [Digital Financial Services](https://interledger.org/financial-services)
 
 # Program Summary:
 We are building a global, open payments network designed to empower financial service providers, fintech innovators, and businesses to create an inclusive financial ecosystem. By building on Interledger, organizations are unlocking the potential of frictionless, global transactions, enabling micropayments, cross-currency interoperability, and seamless financial access for everyone, regardless of identity, geography, or income.
@@ -28,14 +28,14 @@ Designed for digital financial service providers including:
 - Savings cooperatives
 - Neo-banks
 
-This track supports integration of Rafiki into existing financial infrastructure, establishing new financial nodes on the Interledger Network.
+This track supports integration of [Rafiki](https://rafiki.dev/) into existing financial infrastructure, establishing new financial nodes on the Interledger Network.
 
 ⸻
 
 # Interledger | Unlocked
 
 **Who is it for:**
-For web-based platforms (e.g., e-commerce sites, donation platforms) that want to expand payment options for users by integrating Open Payments APIs into their systems. 
+For web-based platforms (e.g., e-commerce sites, donation platforms) that want to expand payment options for users by integrating [Open Payments APIs](https://openpayments.dev/) into their systems. 
 
 Funding range: Up to $150,000 USD
 
