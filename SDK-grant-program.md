@@ -51,7 +51,7 @@ Software development kits (SDKs) make it easier for software developers to use w
 
 [Kiota](https://github.com/microsoft/kiota) is a command line tool that creates well-structured, idiomatic SDKs in multiple programming languages from OpenAPI documents. It also permits language-specific additions when necessary for functionality that cannot be expressed in an OpenAPI document.
 
-[GitHub](https://github.blog/news-insights/product-news/our-move-to-generated-sdks/) uses Kiota for its official SDKs.
+[GitHub](https://github.blog/news-insights/product-news/our-move-to-generated-sdks/) uses Kiota for its official SDKs. Microsoft uses Kiota for an API with [20,000 endpoints](https://apisyouwonthate.com/podcast/microsoft-kiota-graph-api-darrel-miller-vincent-biret/).
 
 Kiota is available under a free and open source license ([MIT](https://github.com/microsoft/kiota/blob/main/LICENSE)).
 
