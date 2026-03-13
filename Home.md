@@ -2,7 +2,7 @@
 
 **About Interledger Grants and Programs**
 
-The Interledger Foundation works across multiple countries, managing grants and building long-term relationships with partners working in:
+The [Interledger Foundation](https://interledger.org/) works across multiple countries, managing grants and building long-term relationships with partners working in:
 - Technology
 - Policy
 - Global development
@@ -27,15 +27,15 @@ Our work began with bold experimentation and evolved into building durable, publ
 
 Our grantmaking and partnerships have helped kick-start:
 
-🌍 **Educational Ecosystems**
+🌍 **[Educational Ecosystems](https://interledger.org/education)**
 
 University partnerships across three continents, building a long-term talent pipeline through students and professors.
 
-💳 **Live Financial Pilots**
+💳 **[Live Financial Pilots](https://interledger.org/financial-services)**
 
 Regulated financial service providers testing real payment flows with real users.
 
-🏛 **Policy Leadership**
+🏛 **[Policy Leadership](https://interledger.org/news/interledger-internet-governance-forum-2025)**
 
 Direct engagement with global policy forums (including the United Nations) to align open payments with public-interest goals.
 
