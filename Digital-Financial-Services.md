@@ -16,7 +16,7 @@ Note: The 2025 application window has closed. Stay tuned for new opportunities i
 
 # Interledger | Enabled
 
-# Who is it for:
+**Who is it for:**
 Designed for digital financial service providers, including digital wallets, mobile money providers, banks, savings co-ops, and neo-banks—this track helps integrate Rafiki into existing financial infrastructures, establishing new financial nodes on the Interledger Network.
 
 Funding range: Up to $250,000 USD
@@ -34,7 +34,7 @@ This track supports integration of Rafiki into existing financial infrastructure
 
 # Interledger | Unlocked
 
-# Who is it for:
+**Who is it for:**
 For web-based platforms (e.g., e-commerce sites, donation platforms) that want to expand payment options for users by integrating Open Payments APIs into their systems. 
 
 Funding range: Up to $150,000 USD
