@@ -65,8 +65,8 @@ Funds may support:
 - Advancing financial inclusion through open payments
 
 More Information
-- Submit a Grant Inquiry Request Form
+- Submit a [Grant Inquiry Request Form](https://docs.google.com/forms/d/e/1FAIpQLSckgQibchHNXn07zSv7si5YTcPeyjHY5OANgAeTBv8aVn-t4A/viewform)
 - Email: programteam (at) interledger (dot) org
 - Join our Slack channel: #cfp-financial-services
-- Sign up for the ILF Newsletter
+- Sign up for the [Interledger Foundation Newsletter](https://ci3.googleusercontent.com/mail-sig/AIorK4wslQKsO9yBlsLm4Dtd0o6G4ZBzz5zcJSWbVSgzXQETMoO9cbmJ-AKMmrPkm2KSoD9XpkbkydUmzMDm)
 
