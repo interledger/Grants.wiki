@@ -17,6 +17,6 @@ Submissions from diverse faculty teams are strongly encouraged. Applying univers
 
 **Selection Criteria:**
 What should programs aim to achieve?
-- Enable Faculty Initiatives: Implement forward-thinking programs that promote digital financial literacy and inclusion.
-- Increase Student Engagement: Enhance student interaction with open-payment technologies and digital financial inclusion, with a focus on the Interledger Protocol.
-- Showcase Career Pathways: Highlight careers in open payments, open-source development, sustainable development, and fintech.
+- **Enable Faculty Initiatives:** Implement forward-thinking programs that promote digital financial literacy, access and inclusion.
+- **Increase Student Engagement:** Enhance student interaction with open-payment technologies and digital financial inclusion, with a focus on the Interledger Protocol.
+- **Showcase Career Pathways:** Highlight careers in open payments, open-source development, sustainable development, and fintech.
