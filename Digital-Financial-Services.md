@@ -62,7 +62,7 @@ How Funds Can Be Used
 Funds may support:
 - Technical development & integration
 - Platform expansion & user adoption
-- Advancing financial inclusion through open payments
+- Advancing financial access through open payments
 
 More Information
 - Submit a [Grant Inquiry Request Form](https://docs.google.com/forms/d/e/1FAIpQLSckgQibchHNXn07zSv7si5YTcPeyjHY5OANgAeTBv8aVn-t4A/viewform)
