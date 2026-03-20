@@ -1,4 +1,4 @@
-## Overview
+### **Program Overview**
 
 Interledger on Campus is a brand new mini grant program designed to support student led, club level initiatives at accredited universities around the world. The program will award up to USD $5,000 in grant funding to student organizations exploring open payments, interoperability, digital financial access and financial health through hands-on, peer-driven activities.
 
