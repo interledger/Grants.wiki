@@ -4,13 +4,13 @@ Interledger on Campus is a brand new mini grant program designed to support stud
 
 Building on the Foundation’s Interledger [NextGen Higher Education](https://interledger.org/education) program, the Interledger on Campus grant program places students at the center of innovation, empowering campus clubs to design and deliver engagement activities that bring open payment concepts to life.
 
-**Who is it for?**
+### **Who is it for?**
 - Student-led, club-level initiatives at accredited universities around the world
 
-**Funding Range:**
+### **Funding Range:**
 Up to USD $5,000 grants available to university student clubs exploring open payments, digital financial access and financial health.
 
-**Application Process:**
+### **Application Process:**
 Applicants will be required to submit a short application, including a two-page concept note, a budget and timeline document outlining key milestones, and an institutional letter of support from an accredited higher education institution confirming fund management and oversight.
 
 To learn more about this grant program, students can download the program factsheet and [view our resources](https://drive.google.com/drive/folders/1rWZl5kuOUykSAemOiK-8bmiUujBfdqKo?usp=share_link).
