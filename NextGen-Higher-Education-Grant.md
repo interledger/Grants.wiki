@@ -2,7 +2,8 @@
 
 ### **Program Overview:**
 The [Interledger-NextGen Higher Education Program](https://interledger.org/grant/education) advances research, curriculum development, and hands-on training, equipping students and educators with expertise in open-payment technologies and inclusive digital finance while exploring emerging fintech career pathways. The Interledger Foundation is currently welcoming Letters of Intent (LOIs) from diverse higher education institutions ready to establish or expand programs that provide real-world experience in open-source practices, open-payment technologies, and inclusive digital financial systems.
-The 2025 application window has closed, stay tuned for new opportunities in 2026. For more on the 2025 grantees, view the blog.
+
+The 2025 application window has closed, stay tuned for new opportunities in 2026. For more on the 2025 grantees, [view the blog](https://interledger.org/news/announcing-awardees-interledger-nextgen-higher-education-grant-program).
 
 ### **Who is it for?**
 - Public and private (two to four-year institutions)
