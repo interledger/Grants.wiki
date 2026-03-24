@@ -48,7 +48,7 @@ This FAQ addresses common questions about our grantmaking process, funding oppor
 > * Events that promote awareness of open payments and financial inclusion
 Projects should demonstrate clear educational or community impact within the campus ecosystem; and promote awareness, education, or experimentation with Interledger concepts.
 
-###What kinds of projects are not eligible?
+### What kinds of projects are not eligible?
 - The program generally does not fund initiatives that 
 - Personal profit-seeking ventures
 - Activities unrelated to Interledger or open payment technologies
