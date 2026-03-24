@@ -11,4 +11,5 @@
 Web Monetization’s development is led by the [Interledger Foundation](https://interledger.org/) and financial service providers supporting the [Open Payments specification](https://openpayments.dev/) within a World Wide Web Consortium (W3C) technology standards incubator group.
 
 ## **Application Process:**
-The next call for proposals will open in the first half of 2026. Stay informed about this grant program and grantee updated in our [community forum](https://community.interledger.org/) and [email newsletter](https://community.interledger.org/).
+
+The next call for proposals will open in the first half of 2027. Stay informed about this grant program and grantee updated in our [community forum](https://community.interledger.org/) and [email newsletter](https://community.interledger.org/).
