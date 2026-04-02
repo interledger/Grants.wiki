@@ -11,7 +11,7 @@ A call for proposals is now open in these areas:
 * Software libraries for [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) [HTTP Message Signatures](https://httpsig.org/) (up to $5,000 per language)
 * Documenting Open Payments flows in [Arazzo Specification](https://www.openapis.org/arazzo-specification) (up to $1,000)
 * Support for Arazzo Specification in the Kiota SDK generator (up to $25,000)
-* Support for [RFC 9635 in curl](https://github.com/curl/curl/discussions/13376) (up to $10,000)
+* Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376) (up to $10,000)
 
 ## What you need to know
 
