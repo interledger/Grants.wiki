@@ -29,7 +29,7 @@ The call for proposals started 2026-04-01 and will remain open until the grant p
 
 ### How do I budget my proposal?
 
-Proposals should define a work scope with a plausible, 1–12 month timeline and proportional budget in line with the maximum quantities stated above.
+Proposals should define a work scope with a plausible, 1–12 month timeline and proportional budget of $5,000–25,000.
 
 
 ### What is the Open Payments API?
