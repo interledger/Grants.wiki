@@ -13,6 +13,8 @@ A call for proposals is now open in these areas:
 * Support for Arazzo Specification in the Kiota SDK generator
 * Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376)
 
+**Note: This is a _call for proposals_, not a feature bounty program.**
+
 ## What you need to know
 
 ### Who is eligible to apply?
