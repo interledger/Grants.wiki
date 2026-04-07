@@ -58,6 +58,20 @@ Software development kits (SDKs) make it easier for software developers to use w
 Kiota is available under a free and open source license ([MIT](https://github.com/microsoft/kiota/blob/main/LICENSE)).
 
 
+### Do I need to be a maintainer of [FOSS project] to submit a proposal?
+
+You do not need to be a maintainer of the software projects in the scope of this grant program to apply. Your proposal should include engaging with the maintainers to propose your scope of work, gathering their requirements, and how you plan to meet their expectations for your feature to be merged.
+
+
+### Can I use generative AI/ML/LLMs to complete this work?
+
+Use of generative AI is permitted with disclosure. All use of generative AI must be disclosed in the grant application, reports, and in the pull requests to the projects. Disclosure includes [Badge AI](https://www.badgeai.org/), the models used, and the prompts used.
+
+Grant applicants are expected to be able to complete all tasks without use of AI tools. Use of AI is permitted as a tool, not as a replacement for expertise and experience.
+
+Grantees are responsible for thoroughly reviewing 100% of AI-generated output.
+
+
 ### Where can I get more information?
 
 Search for existing questions and then ask in:
