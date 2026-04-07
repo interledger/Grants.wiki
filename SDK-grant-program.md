@@ -58,9 +58,11 @@ Kiota is available under a free and open source license ([MIT](https://github.co
 
 ### Where can I get more information?
 
-**Ask in [GitHub Discussions](https://github.com/interledger/Grants/discussions)**
+Search for existing questions and then ask in:
 
-Ask in the [#cfp-sdk](https://interledger.slack.com/archives/C0AJYTV7B9P) channel in our [community Slack workspace](https://communityinviter.com/apps/interledger/interledger-working-groups-slack)
+1. **[GitHub Discussions](https://github.com/interledger/Grants/discussions?discussions_q=label%3Asdk)**
+
+2. [#cfp-sdk](https://interledger.slack.com/archives/C0AJYTV7B9P) channel in our [community Slack workspace](https://communityinviter.com/apps/interledger/interledger-working-groups-slack)
 
 ## [Apply Now](https://submit.interledger.org/submit/aa0c3d75-be6d-42ff-9146-a9826dfbf4f8/view)
 
