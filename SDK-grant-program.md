@@ -5,13 +5,13 @@ The [Interledger Foundation](https://interledger.org/?ref=github)’s SDK grant 
 SDKs reduce the time and effort required to integrate a web API into an app. However, creating bespoke SDKs in many programming languages requires broad expertise and duplicative maintenance effort. Tools exist to automate the creation and maintenance of SDKs, but do not yet support the latest security features used by Open Payments.
 
 A call for proposals is now open in these areas:
-* Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/) (up to $25,000)
-* Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for TypeScript, PHP, Python, and Go (up to $10,000 per language)
-* Support for [Rust](https://github.com/microsoft/kiota/issues/4436) and Ruby languages in the Kiota SDK generator (up to $25,000 per language)
-* Software libraries for [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) [HTTP Message Signatures](https://httpsig.org/) (up to $5,000 per language)
-* Documenting Open Payments flows in [Arazzo Specification](https://www.openapis.org/arazzo-specification) (up to $1,000)
-* Support for Arazzo Specification in the Kiota SDK generator (up to $25,000)
-* Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376) (up to $10,000)
+* Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/)
+* Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for TypeScript, PHP, Python, and Go
+* Support for [Rust](https://github.com/microsoft/kiota/issues/4436) and Ruby languages in the Kiota SDK generator
+* Software libraries for [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) [HTTP Message Signatures](https://httpsig.org/)
+* Documenting Open Payments flows in [Arazzo Specification](https://www.openapis.org/arazzo-specification)
+* Support for Arazzo Specification in the Kiota SDK generator
+* Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376)
 
 ## What you need to know
 
@@ -27,7 +27,7 @@ The call for proposals started 2026-04-01 and will remain open until the grant p
 
 ### How do I budget my proposal?
 
-Proposals should define a work scope with a plausible, 3–12 month timeline and proportional budget in line with the maximum quantities stated above. 
+Proposals should define a work scope with a plausible, 1–12 month timeline and proportional budget in line with the maximum quantities stated above.
 
 
 ### What is the Open Payments API?
