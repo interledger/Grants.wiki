@@ -90,7 +90,7 @@ Search for existing questions and then ask in:
 | **Grant program theme**           | software development, standards                               |
 | **Call for proposals start date** | 2026-04-01                                                    |
 | **Call for proposals close date** | 2026-12-01 or sooner                                          |
-| **Application link**              | [submit.interledger.org](https://submit.interledger.org/TODO) |
+| **Application link**              | [submit.interledger.org](https://submit.interledger.org/submit/aa0c3d75-be6d-42ff-9146-a9826dfbf4f8/view) |
 | **Grant amount**                  | $5,000–25,000                                                 |
 | **Number of awards**              | varies                                                        |
 | **Program officer**               | [@jeremiahlee](https://github.com/jeremiahlee/)               |
