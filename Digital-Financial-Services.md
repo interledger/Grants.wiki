@@ -72,6 +72,9 @@ More Information
 
 ## Grantees
 
+- Mifos Initiative
+- Paysys Labs
+- Kanzu Code
 - Paystreme
 - The People's Clearinghouse
 - ThitsaWorks
