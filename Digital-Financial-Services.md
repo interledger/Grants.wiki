@@ -71,7 +71,7 @@ More Information
 - Sign up for the [Interledger Foundation Newsletter](https://ci3.googleusercontent.com/mail-sig/AIorK4wslQKsO9yBlsLm4Dtd0o6G4ZBzz5zcJSWbVSgzXQETMoO9cbmJ-AKMmrPkm2KSoD9XpkbkydUmzMDm)
 
 ## Grantees
-### [2022](https://interledger.org/news/announcing-twelve-recipients-our-financial-services-awards)
+
 - Paystreme
 - The People's Clearinghouse
 - ThitsaWorks
