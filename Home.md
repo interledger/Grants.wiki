@@ -29,11 +29,11 @@ Our grantmaking and partnerships have helped kick-start:
 
 🌍 **[Educational Ecosystems](https://interledger.org/education)**
 
-University partnerships across three continents, building a long-term talent pipeline through students and professors.
+[University partnerships](https://github.com/interledger/Grants/wiki/NextGen-Higher-Education-Grant#nextgen-higher-education-gratees) across three continents, building a long-term talent pipeline through students and professors.
 
 💳 **[Live Financial Pilots](https://interledger.org/financial-services)**
 
-Regulated financial service providers testing real payment flows with real users.
+Regulated [financial service providers](https://interledger.org/news/redefining-financial-inclusion-chimoney) testing real payment flows with real users.
 
 🏛 **[Policy Leadership](https://interledger.org/news/interledger-internet-governance-forum-2025)**
 
