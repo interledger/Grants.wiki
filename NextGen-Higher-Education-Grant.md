@@ -21,3 +21,13 @@ What should programs aim to achieve?
 - **Enable Faculty Initiatives:** Implement forward-thinking programs that promote digital financial literacy, access and inclusion.
 - **Increase Student Engagement:** Enhance student interaction with open-payment technologies and digital financial inclusion, with a focus on the Interledger Protocol.
 - **Showcase Career Pathways:** Highlight careers in open payments, open-source development, sustainable development, and fintech.
+
+## NextGen Higher Education Gratees
+- [University of Cape Town](https://www.youtube.com/watch?v=wRkK198cACo) (South Africa)
+- [Bowie State University](https://www.youtube.com/watch?time_continue=6&v=_FDc_Stga5g&embeds_referring_euri=https%3A%2F%2Finterledger.org%2F&source_ve_path=MTY0OTksMjg2NjQsMTY0OTksMjg2NjQsMTY0OTksMjg2NjMsMjM4NTE) (United States)
+- [The Hague University of Applied Sciences](https://community.interledger.org/aasscheman_767/future-of-open-payments-bridging-finance-technology-and-law-for-financial-inclusion-ilf-grant-4cee) (The Netherlands)
+- [United States International University of Africa](https://community.interledger.org/sabrooke_375/nextgen-higher-education-usiu-africa-ilf-grant-progress-report-493n) (Kenya)
+- [Alabama A & M](https://www.aamu.edu/) (United States)
+- Benedict College (United States)
+- [Western Sydney University](https://www.linkedin.com/company/western-sydney-university/) (Australia)
+- [Covenant University](https://www.linkedin.com/company/covenant-university/) (Nigeria)
