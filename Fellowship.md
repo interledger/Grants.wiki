@@ -33,7 +33,7 @@ Project duration
 ## Application Process:
 **The 2026 Interledger Fellowship Program is now open.**
 ### Apply Now
-- Applications for the Interledger Foundation Fellowship program will be accepted via **[Submittable](https://submit.interledger.org/submit/352640/2026-interledger-fellowship/eligibility) from April 1, 2026, 12 am EDT until June 15th, 2026, 11.59 EDT.**
+- Applications for the Interledger Foundation Fellowship program will be accepted via **[Submittable](https://submit.interledger.org/submit/352640/2026-interledger-fellowship/eligibility)** from April 1, 2026, 12 am EDT until June 15th, 2026, 11.59 EDT.
 - Applications will be accepted until **June 15th, 2026, 11.59 EDT**.
 
 ## Where can I get more information?
