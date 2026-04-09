@@ -92,7 +92,7 @@ More Information
 - MUDA OTC Escrow
 - ENEZA
 
-## **Grant Reports 2025**
+## **Grant Reports**
 - [BessPay second interim report](https://community.interledger.org/besspaysocial/besspay-2nd-ilf-interim-report-narrative-49ch)
 - [Kanzu Microloans second interim report](https://community.interledger.org/kanzufinance/kanzu-microloans-ilf-grant-progress-report-2-59b0)
 - [PaySys Labs second interim report](https://community.interledger.org/arif-paysyslabs/paysys-labs-ilf-grant-progress-report-1bjf)
