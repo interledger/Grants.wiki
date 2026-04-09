@@ -31,6 +31,27 @@ The grant program is open to emerging scholars, practitioners, engineers, journa
 Project duration
 
 ## Application Process:
-- **Applications for the Interledger Fellowship Program will open on April 1, 2026.**
-- **Applications close June 15, 2026.**
+**The 2026 Interledger Fellowship Program is now open.**
+### Applications for the Interledger Foundation Fellowship program will be accepted via [Submittable](https://submit.interledger.org/submit/352640/2026-interledger-fellowship/eligibility) from April 1, 2026, 12 am EDT until June 15th, 2026, 11.59 EDT.Applications for the Interledger Foundation Fellowship program will be accepted via [Submittable](https://submit.interledger.org/submit/352640/2026-interledger-fellowship/eligibility) from April 1, 2026, 12 am EDT until June 15th, 2026, 11.59 EDT.**
+- **Applications will be accepted until June 15th, 2026, 11.59 EDT.**
 
+## Where can I get more information?
+- For further details on the current call for proposals' eligibility requirements, application form, and additional information, please refer to the [FAQ](https://interledger.org/grant/ambassadors/faq) and the [Application Guide](https://interledger.org/sites/default/files/document-uploads/2026-fellowship-application-guide_0.pdf).For further details on the current call for proposals' eligibility requirements, application form, and additional information, please refer to the [FAQ](https://interledger.org/grant/ambassadors/faq) and the [Application Guide](https://interledger.org/sites/default/files/document-uploads/2026-fellowship-application-guide_0.pdf).
+
+## Past Fellows
+The Interledger Foundation Fellowship program is a pilot initiative that builds upon the success of the preceding Interledger Ambassadorship program. Since 2020, the Interledger Ambassadorship program has supported researchers, advocates, educators, technical developers, and journalists in our ongoing areas of interest: open-source technology, community engagement, advocacy, accessibility, education, and research. These areas will remain central to the Fellowship. This initiative is designed to remove barriers to economic participation worldwide. 
+
+Here are some of their stories.
+- [Sheena Allen](https://interledger.org/grant/fellowship/sheena-allen)[Sheena Allen](https://interledger.org/grant/fellowship/sheena-allen)
+- [Santosh Viswanatham](https://interledger.org/grant/fellowship/santosh-viswanatham)[Santosh Viswanatham](https://interledger.org/grant/fellowship/santosh-viswanatham)
+- [Kokayi Walker](https://interledger.org/grant/fellowship/kokayi-walker)[Kokayi Walker](https://interledger.org/grant/fellowship/kokayi-walker)
+- [Victoria Coker](https://interledger.org/grant/fellowship/victoria-coker)[Victoria Coker](https://interledger.org/grant/fellowship/victoria-coker)
+- [Gavin Chait](https://interledger.org/grant/fellowship/gavin-chait)[Gavin Chait](https://interledger.org/grant/fellowship/gavin-chait)
+- [Smriti Parsheera](https://interledger.org/grant/fellowship/smriti-parsheera)[Smriti Parsheera](https://interledger.org/grant/fellowship/smriti-parsheera)
+- [Ayden Férdeline](https://interledger.org/grant/fellowship/ayden-ferdeline)[Ayden Férdeline](https://interledger.org/grant/fellowship/ayden-ferdeline)
+- [Erica Hargreave](https://interledger.org/grant/fellowship/erica-hargreave)[Erica Hargreave](https://interledger.org/grant/fellowship/erica-hargreave)
+- [Xiaoji Song](https://interledger.org/grant/fellowship/xiaoji-song)[Xiaoji Song](https://interledger.org/grant/fellowship/xiaoji-song)
+- [Jeremiah Lee](https://interledger.org/grant/fellowship/jeremiah-lee)[Jeremiah Lee](https://interledger.org/grant/fellowship/jeremiah-lee)
+- [Stephanie Perrin](https://interledger.org/grant/fellowship/stephanie-perrin)[Stephanie Perrin](https://interledger.org/grant/fellowship/stephanie-perrin)
+- [Lawil Karama](https://interledger.org/grant/fellowship/lawil-karama)[Lawil Karama](https://interledger.org/grant/fellowship/lawil-karama)
+- [Andria Barrett](https://interledger.org/grant/fellowship/andria-barrett)[Andria Barrett](https://interledger.org/grant/fellowship/andria-barrett)
