@@ -72,11 +72,15 @@ More Information
 
 ## Grantees
 
+- Nepal Internet Foundation
+- Fliqa
+- miPlata
 - Mifos Initiative
 - Paysys Labs
 - Kanzu Code
-- Paystreme
+- Paystreme, WalletGuru
 - The People's Clearinghouse
+- Waag / Here to Support
 - ThitsaWorks
 - BessPay
 - AgnostiPay
