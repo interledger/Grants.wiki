@@ -11,11 +11,16 @@ Building on the Foundation’s Interledger [NextGen Higher Education](https://in
 Up to USD $5,000 grants available to university student clubs exploring open payments, digital financial access and financial health.
 
 ### **Application Process:**
+
+## Apply Now
+
+Apply online at **[Submittable](http://submit.interledger.org/submit/351572/2026-interledger-on-campus-education-mini-grant)**.
+
 Applicants will be required to submit a short application, including a two-page concept note, a budget and timeline document outlining key milestones, and an institutional letter of support from an accredited higher education institution confirming fund management and oversight.
 
-To learn more about this grant program, students can download the program factsheet and [view our resources](https://drive.google.com/drive/folders/1rWZl5kuOUykSAemOiK-8bmiUujBfdqKo?usp=share_link).
+### Where can I get more information?
 
-Apply online at [Submittable](http://submit.interledger.org/submit/351572/2026-interledger-on-campus-education-mini-grant).
+To learn more about this grant program, students can download the [program factsheet](https://interledger.org/sites/default/files/document-uploads/FACTSHEET-2026-InterledgeronCampus-minigrant.pdf) and view the [Inteledger on Campus application resources](https://drive.google.com/drive/folders/1rWZl5kuOUykSAemOiK-8bmiUujBfdqKo?usp=share_link).
 
 ## FAQ:
 
