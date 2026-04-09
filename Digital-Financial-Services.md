@@ -70,6 +70,21 @@ More Information
 - Join our Slack channel: #cfp-financial-services
 - Sign up for the [Interledger Foundation Newsletter](https://ci3.googleusercontent.com/mail-sig/AIorK4wslQKsO9yBlsLm4Dtd0o6G4ZBzz5zcJSWbVSgzXQETMoO9cbmJ-AKMmrPkm2KSoD9XpkbkydUmzMDm)
 
+## Grantees
+### [2022](https://interledger.org/news/announcing-twelve-recipients-our-financial-services-awards)
+- Paystreme
+- The People's Clearinghouse
+- ThitsaWorks
+- BessPay
+- AgnostiPay
+- COOL LION FI
+- Universal Wallet
+- Kult's ILP Open-Source Digital Wallet
+- Cheeri
+- Snake Nation As- A-Tier 1 ILPS
+- MUDA OTC Escrow
+- ENEZA
+
 ## **Grant Reports 2025**
 - [BessPay second interim report](https://community.interledger.org/besspaysocial/besspay-2nd-ilf-interim-report-narrative-49ch)
 - [Kanzu Microloans second interim report](https://community.interledger.org/kanzufinance/kanzu-microloans-ilf-grant-progress-report-2-59b0)
