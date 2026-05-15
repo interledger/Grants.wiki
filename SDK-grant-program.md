@@ -4,16 +4,23 @@ The [Interledger Foundation](https://interledger.org/?ref=github)’s SDK grant 
 
 SDKs reduce the time and effort required to integrate a web API into an app. However, creating bespoke SDKs in many programming languages requires broad expertise and duplicative maintenance effort. Tools exist to automate the creation and maintenance of SDKs, but do not yet support the latest security features used by Open Payments.
 
-A call for proposals is now open in these areas:
+### Call for proposals
+
+Grants awarded:
 * Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/)
 * Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for TypeScript, PHP, Python, and Go
-* Support for [Rust](https://github.com/microsoft/kiota/issues/4436) and Ruby languages in the Kiota SDK generator
-* Software libraries for [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) [HTTP Message Signatures](https://httpsig.org/)
-* Documenting Open Payments flows in [Arazzo Specification](https://www.openapis.org/arazzo-specification)
 * Support for Arazzo Specification in the Kiota SDK generator
+
+High priority call for proposal areas:
+* Support for [Rust](https://github.com/microsoft/kiota/issues/4436) and [Ruby](https://github.com/microsoft/kiota#:~:text=Ruby,-%F0%9F%9B%A0%EF%B8%8F) languages in the Kiota SDK generator
+
+October 2026 call for proposal areas:
+* Software libraries for [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) HTTP Message Signatures that can be used in Kiota and are not already satisfied by [maintained libraries](https://httpsig.org/)
+* Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for PHP, Python, and Go
+* Documenting Open Payments flows in [Arazzo Specification](https://www.openapis.org/arazzo-specification)
 * Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376)
 
-**Note: This is a _call for proposals_, not a feature bounty program.**
+**Note: This is a _call for proposals_, not a "feature bounty" program.**
 
 ## What you need to know
 
@@ -67,7 +74,7 @@ You do not need to be a maintainer of the software projects in the scope of this
 
 Use of generative AI is permitted with disclosure. All use of generative AI must be disclosed in the grant application, reports, and in the pull requests to the projects. Disclosure includes [Badge AI](https://www.badgeai.org/), the models used, and the prompts used.
 
-Grant applicants are expected to be able to complete all tasks without use of AI tools. Use of AI is permitted as a tool, not as a replacement for expertise and experience.
+**Grant applicants are expected to be able to complete all tasks without use of AI tools.** Use of AI is permitted as a tool, not as a replacement for expertise and experience.
 
 Grantees are responsible for thoroughly reviewing 100% of AI-generated output.
 
