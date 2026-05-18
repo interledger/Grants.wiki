@@ -17,7 +17,6 @@ High priority call for proposal areas:
 October 2026 call for proposal areas:
 * Software libraries for [RFC 9421](https://www.rfc-editor.org/rfc/rfc9421.html) HTTP Message Signatures that can be used in Kiota and are not already satisfied by [maintained libraries](https://httpsig.org/)
 * Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for PHP, Python, and Go
-* Documenting Open Payments flows in [Arazzo Specification](https://www.openapis.org/arazzo-specification)
 * Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376)
 
 **Note: This is a _call for proposals_, not a "feature bounty" program.**
