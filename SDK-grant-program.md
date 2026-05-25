@@ -6,7 +6,7 @@ SDKs reduce the time and effort required to integrate a web API into an app. How
 
 ### Call for proposals
 
-Grants awarded:
+Grants awarded [2026-05-25](https://interledger.org/news/sdk-grant-funds-security-features-openapi-specification-and-arazzo-workflow-support-kiota?ref=wiki):
 * Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/)
 * Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for TypeScript, PHP, Python, and Go
 * Support for Arazzo Specification in the Kiota SDK generator
