@@ -10,7 +10,7 @@ The [Interledger Foundation](https://interledger.org/) works across multiple cou
 - Community
 - Philanthropy
 
-From 2020 to 2025, the Interledger Foundation invested $21+ million across 271 projects in 42 countries.
+From 2020 to 2025, the Interledger Foundation committed $21+ million across 271 projects in 42 countries.
 
 Our work began with bold experimentation and evolved into building durable, public-interest financial infrastructure that can be used in the real world.
 
