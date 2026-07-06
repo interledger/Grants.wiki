@@ -8,6 +8,6 @@
 - [SDK grant program - NOW OPEN](https://github.com/interledger/Grants/wiki/SDK-grant-program)
 - [Public Policy Activation](https://github.com/interledger/Grants/wiki/Public-Policy-Activation-Grants)
 - [Research](https://github.com/interledger/Grants/wiki/Call-for-Papers)
-- [Local Impact Mini Grants](https://github.com/interledger/Grants/wiki/Local-Impact-Mini-Grants)
+- [Local Impact Mini Grants - NOW OPEN](https://github.com/interledger/Grants/wiki/Local-Impact-Mini-Grants)
 - [Participation Guidelines](https://github.com/interledger/Grants/wiki/Participation-Guidelines)
 - [Connect with us](https://github.com/interledger/Grants/wiki/Connect-with-us) 
