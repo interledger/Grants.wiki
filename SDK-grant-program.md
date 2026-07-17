@@ -6,12 +6,7 @@ SDKs reduce the time and effort required to integrate a web API into an app. How
 
 ### Call for proposals
 
-Grants awarded [2026-05-25](https://interledger.org/news/sdk-grant-funds-security-features-openapi-specification-and-arazzo-workflow-support-kiota?ref=wiki):
-* Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/)
-* Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for C#, TypeScript
-* Support for Arazzo Specification in the Kiota SDK generator
-
-High priority call for proposal areas:
+Open, high priority call for proposal areas:
 * Support for [Rust](https://github.com/microsoft/kiota/issues/4436) and [Ruby](https://github.com/microsoft/kiota#:~:text=Ruby,-%F0%9F%9B%A0%EF%B8%8F) languages in the Kiota SDK generator
 
 October 2026 call for proposal areas:
@@ -20,6 +15,11 @@ October 2026 call for proposal areas:
 * Support for [RFC 9421 (HTTP Message Signatures) in curl](https://github.com/curl/curl/discussions/13376)
 
 **Note: This is a _call for proposals_, not a "feature bounty" program.**
+
+Proposal areas awarded [2026-05-25](https://interledger.org/news/sdk-grant-funds-security-features-openapi-specification-and-arazzo-workflow-support-kiota?ref=wiki):
+* Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/)
+* Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for C#, TypeScript
+* Support for Arazzo Specification in the Kiota SDK generator
 
 ## What you need to know
 
