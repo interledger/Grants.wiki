@@ -1,12 +1,8 @@
 ## Overview
 
-The [Interledger Foundation](https://interledger.org/?ref=github)’s SDK grant program will provide funding to improve the developer experience of [Open Payments](https://openpayments.dev/) by enabling software development kits (SDKs) to be generated from [its OpenAPI document](https://github.com/interledger/open-payments-node/tree/main/packages/openapi). 
+The [Interledger Foundation](https://interledger.org/?ref=github)’s SDK grant program provided funding to improve the developer experience of [Open Payments](https://openpayments.dev/) by enabling software development kits (SDKs) to be generated from [its OpenAPI document](https://github.com/interledger/open-payments-node/tree/main/packages/openapi). 
 
 SDKs reduce the time and effort required to integrate a web API into an app. However, creating bespoke SDKs in many programming languages requires broad expertise and duplicative maintenance effort. Tools exist to automate the creation and maintenance of SDKs, but do not yet support the latest security features used by Open Payments.
-
-### Call for proposals
-
-* Support for [Rust](https://github.com/microsoft/kiota/issues/4436) and [Ruby](https://github.com/microsoft/kiota#:~:text=Ruby,-%F0%9F%9B%A0%EF%B8%8F) languages in the Kiota SDK generator
 
 
 ### Proposals awarded
@@ -15,6 +11,9 @@ SDKs reduce the time and effort required to integrate a web API into an app. How
 * Support for [RFC 9635](https://www.rfc-editor.org/rfc/rfc9635) Grant Negotiation and Authorization Protocol (GNAP) as a [security scheme](https://spec.openapis.org/oas/latest.html#security-scheme-object) in the [OpenAPI Specification](https://www.openapis.org/)
 * Support for GNAP in the [Kiota SDK generator](https://github.com/microsoft/kiota) for C#, TypeScript
 * Support for Arazzo Specification in the Kiota SDK generator
+
+2026-06-28:
+* Support for [Ruby](https://github.com/microsoft/kiota#:~:text=Ruby,-%F0%9F%9B%A0%EF%B8%8F) language in the Kiota SDK generator
 
 
 ## What you need to know
@@ -99,7 +98,6 @@ Search for existing questions and then ask in:
 
 2. [#cfp-sdk](https://interledger.slack.com/archives/C0AJYTV7B9P) channel in our [community Slack workspace](https://communityinviter.com/apps/interledger/interledger-working-groups-slack)
 
-## [Apply Now](https://submit.interledger.org/submit/aa0c3d75-be6d-42ff-9146-a9826dfbf4f8/view)
 
 ## Info box
 
@@ -108,8 +106,8 @@ Search for existing questions and then ask in:
 | **Grant program name**            | SDK                                                           |
 | **Grant program theme**           | software development, standards                               |
 | **Call for proposals start date** | 2026-04-01                                                    |
-| **Call for proposals close date** | 2026-12-01 or sooner                                          |
-| **Application link**              | [submit.interledger.org](https://submit.interledger.org/submit/aa0c3d75-be6d-42ff-9146-a9826dfbf4f8/view) |
+| **Call for proposals close date** | 2026-08-28                                                    |
+| **Application link**              | [closed](https://submit.interledger.org/submit/aa0c3d75-be6d-42ff-9146-a9826dfbf4f8/view) |
 | **Grant amount**                  | $5,000–25,000                                                 |
 | **Number of awards**              | varies                                                        |
 | **Program officer**               | [@jeremiahlee](https://github.com/jeremiahlee/)               |
