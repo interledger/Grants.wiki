@@ -5,7 +5,7 @@
 - [Fellowship - NOW OPEN](https://github.com/interledger/Grants/wiki/Fellowship) 
 - [Grant for the Web](https://github.com/interledger/Grants/wiki/Grant-for-the-Web)
 - [Open Payments Accelerator](https://github.com/interledger/Grants/wiki/Open-Payments-Accelerator)
-- [SDK grant program - NOW OPEN](https://github.com/interledger/Grants/wiki/SDK-grant-program)
+- [SDK Grant](https://github.com/interledger/Grants/wiki/SDK-grant-program)
 - [Public Policy Activation](https://github.com/interledger/Grants/wiki/Public-Policy-Activation-Grants)
 - [Research](https://github.com/interledger/Grants/wiki/Call-for-Papers)
 - [Local Impact Mini Grants - NOW OPEN](https://github.com/interledger/Grants/wiki/Local-Impact-Mini-Grants)
