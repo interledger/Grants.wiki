@@ -19,7 +19,7 @@ Grants of up to $50,000 USD are available to higher education institutions that 
 
 Apply online at **[Submittable](https://submit.interledger.org/submit)**.
 
-Applications for Phase 1 are open until December 14, 2026. For Phase 1, we ask all interested universities to submit:
+Applications for Phase 1 are open until **December 14, 2026**. For Phase 1, we ask all interested universities to submit:
 
 1. A short application form via [Submittable](https://submit.interledger.org/submit)
 2. Letter of Intent (LOI) / Project Introduction Letter
